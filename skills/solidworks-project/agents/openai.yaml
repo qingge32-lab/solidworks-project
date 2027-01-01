@@ -1,0 +1,4 @@
+interface:
+  display_name: "SolidWorks 机械设计与复核"
+  short_description: "用 SWMCP 建模、验证原生联动，并核对图纸、计算书与三维模型"
+  default_prompt: "用 $solidworks-project 按本次任务书完成 SolidWorks 项目，检查装配引用、运动方向和图纸计算书的一致性。"

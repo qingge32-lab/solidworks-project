@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.log
+*.zip
+*.[sS][lL][dD]*
+*.step
+*.STEP
+*.dwg
+*.DWG
+private/
